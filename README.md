@@ -2,7 +2,7 @@
 
 Messy process in, working product out.
 
-By day, that means full-stack software engineering at Gravta, a Los Angeles company, remotely from Brazil. That code lives in private repositories, so this page is about what I build when nobody asks me to.
+. My jobs code lives in private repositories, so this page is about what I build when nobody asks me to.
 
 ### [Iro Shell](https://github.com/dorvillethiago/iro-shell)
 
