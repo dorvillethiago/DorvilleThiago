@@ -1,8 +1,6 @@
 # Thiago Dorville
 
-Messy process in, working product out.
-
-I work as a software engineer, that code lives in private repositories, so this page is about what I build when nobody asks me to.
+I work as a software engineer. The code I write at work lives in private repositories, so this page is about what I build when nobody asks me to.
 
 ### [Iro Shell](https://github.com/dorvillethiago/iro-shell)
 
