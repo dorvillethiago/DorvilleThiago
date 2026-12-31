@@ -1,30 +1,22 @@
-<img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" alt="ilustração de um computador" min-width="400px" max-width="400px" width="400px" align="right">
+# Thiago Dorville
 
-## 🖖 Hi, i am <strong>Thiago Dorville!</strong>
-<h3>And i'm a software engineer!</h3>
+Messy process in, working product out.
 
-- 💻 Currently working as **Software Engineer** at Gravta.
-- 🎓 Persuing bachelor's in **Information Systems** on CESMAC University.
+By day, that means full-stack software engineering at Gravta, a Los Angeles company, remotely from Brazil. That code lives in private repositories, so this page is about what I build when nobody asks me to.
 
-## 🚀 Hard Skills
+### [Iro Shell](https://github.com/dorvillethiago/iro-shell)
 
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,react,tailwind,sass,ts,docker,py,express,jest,vitest,flask,mysql,nextjs,nuxtjs,postgres,django,jquery,redux,vue,nodejs,php,wordpress,supabase" />
-  </a>
-</p>
+<a href="https://github.com/dorvillethiago/iro-shell"><img src="https://raw.githubusercontent.com/dorvillethiago/iro-shell/main/docs/iro.webp" width="100%" alt="Iro Shell: playing a song from the island, opening files in the terminal, then changing the theme and wallpaper"></a>
 
-## 🛠️ Work Tools
+A Linux desktop where everything follows the same colors, down to the wallpaper. It was supposed to be a few config files. It now has an installer, a test suite and its own theme engine.
 
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=vscode,figma,ps,neovim,bash,git,eclipse,linux,arch" />
-  </a>
-</p>
+### [dev-tools](https://github.com/dorvillethiago/dev-tools)
 
-## 📱 Contact
+My terminal setup. Pick a project and every window opens the way I saved it, so Monday morning starts where Friday ended.
 
-<div align="left">
-    <a href="https://api.whatsapp.com/send?phone=5582996448092" target="blank"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/></a>
-    <a href="https://linkedin.com/in/thiago-dorville-a04404237" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-</div>
+---
+
+**At work:** TypeScript, React, Node.js and Python.<br>
+**After hours:** QML, shell scripts and more Neovim than I'd admit in an interview.
+
+[LinkedIn](https://www.linkedin.com/in/thiago-dorville) · [dorville.com.br](https://dorville.com.br) · [contato@dorville.com.br](mailto:contato@dorville.com.br)
