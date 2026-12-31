@@ -10,6 +10,8 @@ A Linux desktop where everything follows the same colors, down to the wallpaper.
 
 ### [dev-tools](https://github.com/dorvillethiago/dev-tools)
 
+<a href="https://github.com/dorvillethiago/dev-tools"><img width="1320" height="768" alt="image" src="https://github.com/user-attachments/assets/f2ca6be5-5f50-41d5-af47-588d4168fe79" /></a>
+
 My terminal setup. Pick a project and every window opens the way I saved it, so Monday morning starts where Friday ended.
 
 ---
