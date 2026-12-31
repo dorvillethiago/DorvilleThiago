@@ -8,12 +8,6 @@ I work as a software engineer. The code I write at work lives in private reposit
 
 A Linux desktop where everything follows the same colors, down to the wallpaper. It was supposed to be a few config files. It now has an installer, a test suite and its own theme engine.
 
-### [dev-tools](https://github.com/dorvillethiago/dev-tools)
-
-<a href="https://github.com/dorvillethiago/dev-tools"><img width="1320" height="768" alt="image" src="https://github.com/user-attachments/assets/f2ca6be5-5f50-41d5-af47-588d4168fe79" /></a>
-
-My terminal setup. Pick a project and every window opens the way I saved it, so Monday morning starts where Friday ended.
-
 ---
 
 **At work:** TypeScript, React, Node.js and Python.<br>
